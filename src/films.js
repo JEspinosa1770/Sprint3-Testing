@@ -39,8 +39,15 @@ function orderAlphabetically(array) {
 }
 
 // Exercise 5: Order by year, ascending
-function orderByYear() {
-
+function orderByYear(array) {
+  const sortedByYear = [...array].sort((a, b) => {
+    if (a.year < b.year) return -1;
+    if (a.year > b.year) return 1;
+    if (a.title.toUpperCase() < b.title.toUpperCase()) return -1;
+    if (a.title.toUpperCase() > b.title.toUpperCase()) return 1;
+    return 0;
+  })
+  return sortedByYear;
 }
 
 // Exercise 6: Calculate the average of the movies in a category
