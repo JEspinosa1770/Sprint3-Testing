@@ -1,25 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuites name="jest tests" tests="37" failures="19" errors="0" time="2.764">
-  <testsuite name="tests\films.spec.js" errors="0" failures="19" skipped="0" timestamp="2025-10-25T11:21:53" time="2.02" tests="37">
-    <testcase classname="Function &quot;getAllDirectors&quot;" name="should be declared" time="0.028">
+<testsuites name="jest tests" tests="37" failures="19" errors="0" time="2.637">
+  <testsuite name="tests\films.spec.js" errors="0" failures="19" skipped="0" timestamp="2025-10-25T11:24:17" time="1.923" tests="37">
+    <testcase classname="Function &quot;getAllDirectors&quot;" name="should be declared" time="0.026">
     </testcase>
-    <testcase classname="Function &quot;getAllDirectors&quot;" name="should return an array" time="0.058">
+    <testcase classname="Function &quot;getAllDirectors&quot;" name="should return an array" time="0.044">
     </testcase>
-    <testcase classname="Function &quot;getAllDirectors&quot;" name="should return a new array, not update the original one" time="0.011">
+    <testcase classname="Function &quot;getAllDirectors&quot;" name="should return a new array, not update the original one" time="0.006">
     </testcase>
-    <testcase classname="Function &quot;getAllDirectors&quot;" name="should return a new array with the same length as the original one" time="0.004">
+    <testcase classname="Function &quot;getAllDirectors&quot;" name="should return a new array with the same length as the original one" time="0.003">
     </testcase>
     <testcase classname="Function &quot;getMoviesFromDirector&quot;" name="should be declared" time="0.002">
     </testcase>
-    <testcase classname="Function &quot;getMoviesFromDirector&quot;" name="should return an array" time="0.002">
+    <testcase classname="Function &quot;getMoviesFromDirector&quot;" name="should return an array" time="0.001">
     </testcase>
-    <testcase classname="Function &quot;getMoviesFromDirector&quot;" name="should return a new array, not update the original one" time="0.002">
+    <testcase classname="Function &quot;getMoviesFromDirector&quot;" name="should return a new array, not update the original one" time="0.001">
     </testcase>
     <testcase classname="Function &quot;getMoviesFromDirector&quot;" name="should return a new array with the movies from director" time="0.001">
     </testcase>
-    <testcase classname="Function &quot;moviesAverageOfDirector&quot;" name="should be declared" time="0.002">
+    <testcase classname="Function &quot;moviesAverageOfDirector&quot;" name="should be declared" time="0.001">
     </testcase>
-    <testcase classname="Function &quot;moviesAverageOfDirector&quot;" name="should return a number" time="0.015">
+    <testcase classname="Function &quot;moviesAverageOfDirector&quot;" name="should return a number" time="0.011">
       <failure>Error: expect(received).toBe(expected) // Object.is equality
 
 Expected: &quot;number&quot;
@@ -65,7 +65,7 @@ Received: undefined
     </testcase>
     <testcase classname="Function &quot;orderAlphabetically&quot;" name="should be declared" time="0.001">
     </testcase>
-    <testcase classname="Function &quot;orderAlphabetically&quot;" name="should return an array" time="0.002">
+    <testcase classname="Function &quot;orderAlphabetically&quot;" name="should return an array" time="0.001">
       <failure>Error: expect(received).toBe(expected) // Object.is equality
 
 Expected: &quot;object&quot;
@@ -86,7 +86,7 @@ Received: &quot;undefined&quot;
     at runTest (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-runner\build\runTest.js:444:34)
     at Object.worker (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-runner\build\testWorker.js:106:12)</failure>
     </testcase>
-    <testcase classname="Function &quot;orderAlphabetically&quot;" name="should not mutate the original array" time="0.001">
+    <testcase classname="Function &quot;orderAlphabetically&quot;" name="should not mutate the original array" time="0">
     </testcase>
     <testcase classname="Function &quot;orderAlphabetically&quot;" name="should only return the title of the movies, each value should be a string" time="0.001">
       <failure>TypeError: Cannot read properties of undefined (reading &apos;0&apos;)
@@ -106,7 +106,7 @@ Received: &quot;undefined&quot;
     at runTest (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-runner\build\runTest.js:444:34)
     at Object.worker (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-runner\build\testWorker.js:106:12)</failure>
     </testcase>
-    <testcase classname="Function &quot;orderAlphabetically&quot;" name="should return all of items when the array passed has fewer than 20 items" time="0.002">
+    <testcase classname="Function &quot;orderAlphabetically&quot;" name="should return all of items when the array passed has fewer than 20 items" time="0.001">
       <failure>Error: expect(received).toHaveLength(expected)
 
 Matcher error: received value must have a length property whose value must be a number
@@ -149,7 +149,7 @@ Received: undefined
     at runTest (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-runner\build\runTest.js:444:34)
     at Object.worker (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-runner\build\testWorker.js:106:12)</failure>
     </testcase>
-    <testcase classname="Function &quot;orderAlphabetically&quot;" name="should return the top 20 after ordering them alphabetically." time="0.002">
+    <testcase classname="Function &quot;orderAlphabetically&quot;" name="should return the top 20 after ordering them alphabetically." time="0.001">
       <failure>Error: expect(received).toEqual(expected) // deep equality
 
 Expected: [&quot;aaa&quot;, &quot;aab&quot;, &quot;acb&quot;, &quot;acs&quot;, &quot;afb&quot;, &quot;agb&quot;, &quot;anc&quot;, &quot;apo&quot;, &quot;bab&quot;, &quot;bbb&quot;, …]
@@ -172,7 +172,7 @@ Received: undefined
     </testcase>
     <testcase classname="Function &quot;orderByYear&quot;" name="should be declared" time="0.001">
     </testcase>
-    <testcase classname="Function &quot;orderByYear&quot;" name="should return an array" time="0.002">
+    <testcase classname="Function &quot;orderByYear&quot;" name="should return an array" time="0.001">
       <failure>Error: expect(received).toBe(expected) // Object.is equality
 
 Expected: &quot;object&quot;
@@ -216,7 +216,7 @@ Received: undefined
     at runTest (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-runner\build\runTest.js:444:34)
     at Object.worker (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-runner\build\testWorker.js:106:12)</failure>
     </testcase>
-    <testcase classname="Function &quot;orderByYear&quot;" name="should return the new array in ascending order" time="0.002">
+    <testcase classname="Function &quot;orderByYear&quot;" name="should return the new array in ascending order" time="0.003">
       <failure>Error: expect(received).toEqual(expected) // deep equality
 
 Expected: [{&quot;year&quot;: 1982}, {&quot;year&quot;: 1995}, {&quot;year&quot;: 2002}]
@@ -237,7 +237,7 @@ Received: undefined
     at runTest (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-runner\build\runTest.js:444:34)
     at Object.worker (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-runner\build\testWorker.js:106:12)</failure>
     </testcase>
-    <testcase classname="Function &quot;orderByYear&quot;" name="should order movies with the same year by their title, alphabetically" time="0.001">
+    <testcase classname="Function &quot;orderByYear&quot;" name="should order movies with the same year by their title, alphabetically" time="0.002">
       <failure>Error: expect(received).toEqual(expected) // deep equality
 
 Expected: [{&quot;title&quot;: &quot;aab&quot;, &quot;year&quot;: 1982}, {&quot;title&quot;: &quot;bac&quot;, &quot;year&quot;: 1982}, {&quot;title&quot;: &quot;abc&quot;, &quot;year&quot;: 2002}]
@@ -258,7 +258,7 @@ Received: undefined
     at runTest (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-runner\build\runTest.js:444:34)
     at Object.worker (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-runner\build\testWorker.js:106:12)</failure>
     </testcase>
-    <testcase classname="Function &quot;moviesAverageByCategory&quot;" name="ADD YOUR CODE IN films.spec.js file" time="0.001">
+    <testcase classname="Function &quot;moviesAverageByCategory&quot;" name="ADD YOUR CODE IN films.spec.js file" time="0.002">
       <failure>Error: expect(received).toBe(expected) // Object.is equality
 
 Expected: &quot;coffee&quot;
@@ -281,7 +281,7 @@ Received: &quot;function&quot;
     </testcase>
     <testcase classname="Function &quot;hoursToMinutes&quot;" name="should be declared" time="0.001">
     </testcase>
-    <testcase classname="Function &quot;hoursToMinutes&quot;" name="should return an array" time="0.002">
+    <testcase classname="Function &quot;hoursToMinutes&quot;" name="should return an array" time="0.001">
       <failure>Error: expect(received).toBe(expected) // Object.is equality
 
 Expected: true
@@ -304,7 +304,7 @@ Received: false
     </testcase>
     <testcase classname="Function &quot;hoursToMinutes&quot;" name="should return a new array, not update the original one" time="0.001">
     </testcase>
-    <testcase classname="Function &quot;hoursToMinutes&quot;" name="should return an array of movies with duration as a number" time="0.001">
+    <testcase classname="Function &quot;hoursToMinutes&quot;" name="should return an array of movies with duration as a number" time="0">
       <failure>TypeError: Cannot read properties of undefined (reading &apos;0&apos;)
     at Object.&lt;anonymous&gt; (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\tests\films.spec.js:316:41)
     at Promise.then.completed (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-circus\build\utils.js:298:28)
@@ -322,7 +322,7 @@ Received: false
     at runTest (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-runner\build\runTest.js:444:34)
     at Object.worker (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-runner\build\testWorker.js:106:12)</failure>
     </testcase>
-    <testcase classname="Function &quot;hoursToMinutes&quot;" name="should return an array of movies with the correct duration for a 31 minute movie" time="0">
+    <testcase classname="Function &quot;hoursToMinutes&quot;" name="should return an array of movies with the correct duration for a 31 minute movie" time="0.001">
       <failure>TypeError: Cannot read properties of undefined (reading &apos;0&apos;)
     at Object.&lt;anonymous&gt; (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\tests\films.spec.js:321:36)
     at Promise.then.completed (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-circus\build\utils.js:298:28)
@@ -340,7 +340,7 @@ Received: false
     at runTest (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-runner\build\runTest.js:444:34)
     at Object.worker (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-runner\build\testWorker.js:106:12)</failure>
     </testcase>
-    <testcase classname="Function &quot;hoursToMinutes&quot;" name="should return an array of movies with the correct duration for a 341 minute movie" time="0.001">
+    <testcase classname="Function &quot;hoursToMinutes&quot;" name="should return an array of movies with the correct duration for a 341 minute movie" time="0">
       <failure>TypeError: Cannot read properties of undefined (reading &apos;0&apos;)
     at Object.&lt;anonymous&gt; (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\tests\films.spec.js:326:36)
     at Promise.then.completed (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-circus\build\utils.js:298:28)
@@ -401,7 +401,7 @@ Received: false
     </testcase>
     <testcase classname="Function &quot;bestFilmOfYear&quot;" name="should return a new array, not update the original one" time="0.001">
     </testcase>
-    <testcase classname="Function &quot;bestFilmOfYear&quot;" name="should return the best film of a year, searching in an array" time="0.002">
+    <testcase classname="Function &quot;bestFilmOfYear&quot;" name="should return the best film of a year, searching in an array" time="0.001">
       <failure>Error: expect(received).toEqual(expected) // deep equality
 
 Expected: [{&quot;director&quot;: &quot;Stanley Kubrick&quot;, &quot;duration&quot;: &quot;1h 28min&quot;, &quot;genre&quot;: [&quot;Drama&quot;, &quot;War&quot;], &quot;score&quot;: 8.4, &quot;title&quot;: &quot;Film2&quot;, &quot;year&quot;: 1957}]
