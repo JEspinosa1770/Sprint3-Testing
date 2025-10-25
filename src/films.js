@@ -29,10 +29,8 @@ function moviesAverageOfDirector(array, director) {
 // Exercise 4:  Alphabetic order by title 
 function orderAlphabetically(array) {
   const newArray = [...array].sort((a, b) => {
-    const aTitle = a.title.toUpperCase();
-    const bTitle = b.title.toUpperCase();
-    if (aTitle < bTitle) return -1;
-    if (bTitle < aTitle) return 1;
+    if (a.title.toUpperCase() < b.title.toUpperCase()) return -1;
+    if (a.title.toUpperCase() > b.title.toUpperCase()) return 1;
     return 0;
   }).slice(0,20);
   return newArray.map(obj => obj.title); 
