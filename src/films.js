@@ -1,3 +1,5 @@
+const movies = require('./data')
+
 // Exercise 1: Get the array of all directors.
 function getAllDirectors(array) {
   let result =  array.map(obj => obj.director);
@@ -49,8 +51,21 @@ function orderByYear(array) {
 }
 
 // Exercise 6: Calculate the average of the movies in a category
-function moviesAverageByCategory() {
-
+function moviesAverageByCategory(category) {
+  if (category == '') return null;
+  const filmsCategory = movies.filter(film => {
+    return film.genre.includes(category);
+  });
+  if (filmsCategory) {
+    const {total, count} = filmsCategory.reduce((acc, obj) => { 
+      acc.total += obj.score;
+      acc.count ++;
+    return acc;
+    }, {total: 0, count: 0});
+  if (count === 0) return 0;
+  let result = total / count;
+  return Number(result.toFixed(2));
+  }
 }
 
 // Exercise 7: Modify the duration of movies to minutes

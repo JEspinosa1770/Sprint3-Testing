@@ -293,8 +293,24 @@ describe('Function "orderByYear"', () => {
 // Exercise 6
 // YOUR CODE HERE. Test moviesAverageByCategory()
 describe('Function "moviesAverageByCategory"', () => {
-  it('ADD YOUR CODE IN films.spec.js file', () => {
-    expect(typeof hoursToMinutes).toBe('coffee');
+  it('should be declared', () => {
+    expect(typeof moviesAverageByCategory).toBe('function');
+  });
+
+  it('should return a number if the input is a not empty string', () => {
+    expect(typeof moviesAverageByCategory('Crime')).toBe('number')
+  });
+
+  it('should return a null if the input is a empty string', () => {
+    expect(moviesAverageByCategory('')).toBeNull();
+  });
+
+  it('should return a 0 if the category does not exist', () => {
+    expect(moviesAverageByCategory('Slasher')).toBe(0);
+  });
+
+  it('should return the average by category', () => {
+    expect(moviesAverageByCategory('Horror')).toBeCloseTo(8.34, 2)
   });
 });
 
