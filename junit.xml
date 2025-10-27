@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuites name="jest tests" tests="41" failures="7" errors="0" time="0.565">
-  <testsuite name="tests\films.spec.js" errors="0" failures="7" skipped="0" timestamp="2025-10-26T18:58:14" time="0.37" tests="41">
+<testsuites name="jest tests" tests="41" failures="2" errors="0" time="0.648">
+  <testsuite name="tests\films.spec.js" errors="0" failures="2" skipped="0" timestamp="2025-10-27T10:26:23" time="0.452" tests="41">
     <testcase classname="Function &quot;getAllDirectors&quot;" name="should be declared" time="0.004">
     </testcase>
-    <testcase classname="Function &quot;getAllDirectors&quot;" name="should return an array" time="0.008">
+    <testcase classname="Function &quot;getAllDirectors&quot;" name="should return an array" time="0.002">
     </testcase>
-    <testcase classname="Function &quot;getAllDirectors&quot;" name="should return a new array, not update the original one" time="0.002">
+    <testcase classname="Function &quot;getAllDirectors&quot;" name="should return a new array, not update the original one" time="0.001">
     </testcase>
-    <testcase classname="Function &quot;getAllDirectors&quot;" name="should return a new array with the same length as the original one" time="0">
+    <testcase classname="Function &quot;getAllDirectors&quot;" name="should return a new array with the same length as the original one" time="0.001">
     </testcase>
     <testcase classname="Function &quot;getMoviesFromDirector&quot;" name="should be declared" time="0">
     </testcase>
@@ -29,15 +29,15 @@
     </testcase>
     <testcase classname="Function &quot;orderAlphabetically&quot;" name="should return an array" time="0">
     </testcase>
-    <testcase classname="Function &quot;orderAlphabetically&quot;" name="should not mutate the original array" time="0">
+    <testcase classname="Function &quot;orderAlphabetically&quot;" name="should not mutate the original array" time="0.001">
     </testcase>
     <testcase classname="Function &quot;orderAlphabetically&quot;" name="should only return the title of the movies, each value should be a string" time="0">
     </testcase>
     <testcase classname="Function &quot;orderAlphabetically&quot;" name="should return all of items when the array passed has fewer than 20 items" time="0">
     </testcase>
-    <testcase classname="Function &quot;orderAlphabetically&quot;" name="should order them alphabetically." time="0">
+    <testcase classname="Function &quot;orderAlphabetically&quot;" name="should order them alphabetically." time="0.001">
     </testcase>
-    <testcase classname="Function &quot;orderAlphabetically&quot;" name="should return the top 20 after ordering them alphabetically." time="0.001">
+    <testcase classname="Function &quot;orderAlphabetically&quot;" name="should return the top 20 after ordering them alphabetically." time="0">
     </testcase>
     <testcase classname="Function &quot;orderByYear&quot;" name="should be declared" time="0">
     </testcase>
@@ -55,112 +55,29 @@
     </testcase>
     <testcase classname="Function &quot;moviesAverageByCategory&quot;" name="should return a number if the input is a not empty string" time="0">
     </testcase>
-    <testcase classname="Function &quot;moviesAverageByCategory&quot;" name="should return a null if the input is a empty string" time="0.001">
+    <testcase classname="Function &quot;moviesAverageByCategory&quot;" name="should return a null if the input is a empty string" time="0">
     </testcase>
-    <testcase classname="Function &quot;moviesAverageByCategory&quot;" name="should return a 0 if the category does not exist" time="0">
+    <testcase classname="Function &quot;moviesAverageByCategory&quot;" name="should return a 0 if the category does not exist" time="0.001">
     </testcase>
     <testcase classname="Function &quot;moviesAverageByCategory&quot;" name="should return the average by category" time="0">
     </testcase>
     <testcase classname="Function &quot;hoursToMinutes&quot;" name="should be declared" time="0">
     </testcase>
-    <testcase classname="Function &quot;hoursToMinutes&quot;" name="should return an array" time="0.001">
-      <failure>Error: expect(received).toBe(expected) // Object.is equality
-
-Expected: true
-Received: false
-    at Object.toBe (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\tests\films.spec.js:324:53)
-    at Promise.then.completed (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-circus\build\utils.js:298:28)
-    at new Promise (&lt;anonymous&gt;)
-    at callAsyncCircusFn (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-circus\build\utils.js:231:10)
-    at _callCircusTest (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-circus\build\run.js:316:40)
-    at processTicksAndRejections (node:internal/process/task_queues:105:5)
-    at _runTest (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-circus\build\run.js:252:3)
-    at _runTestsForDescribeBlock (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-circus\build\run.js:126:9)
-    at _runTestsForDescribeBlock (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-circus\build\run.js:121:9)
-    at run (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-circus\build\run.js:71:3)
-    at runAndTransformResultsToJestFormat (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
-    at jestAdapter (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
-    at runTestInternal (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-runner\build\runTest.js:367:16)
-    at runTest (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-runner\build\runTest.js:444:34)
-    at Object.worker (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-runner\build\testWorker.js:106:12)</failure>
+    <testcase classname="Function &quot;hoursToMinutes&quot;" name="should return an array" time="0">
     </testcase>
-    <testcase classname="Function &quot;hoursToMinutes&quot;" name="should return a new array, not update the original one" time="0">
+    <testcase classname="Function &quot;hoursToMinutes&quot;" name="should return a new array, not update the original one" time="0.001">
     </testcase>
-    <testcase classname="Function &quot;hoursToMinutes&quot;" name="should return an array of movies with duration as a number" time="0.001">
-      <failure>TypeError: Cannot read properties of undefined (reading &apos;0&apos;)
-    at Object.&lt;anonymous&gt; (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\tests\films.spec.js:332:41)
-    at Promise.then.completed (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-circus\build\utils.js:298:28)
-    at new Promise (&lt;anonymous&gt;)
-    at callAsyncCircusFn (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-circus\build\utils.js:231:10)
-    at _callCircusTest (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-circus\build\run.js:316:40)
-    at processTicksAndRejections (node:internal/process/task_queues:105:5)
-    at _runTest (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-circus\build\run.js:252:3)
-    at _runTestsForDescribeBlock (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-circus\build\run.js:126:9)
-    at _runTestsForDescribeBlock (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-circus\build\run.js:121:9)
-    at run (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-circus\build\run.js:71:3)
-    at runAndTransformResultsToJestFormat (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
-    at jestAdapter (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
-    at runTestInternal (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-runner\build\runTest.js:367:16)
-    at runTest (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-runner\build\runTest.js:444:34)
-    at Object.worker (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-runner\build\testWorker.js:106:12)</failure>
+    <testcase classname="Function &quot;hoursToMinutes&quot;" name="should return an array of movies with duration as a number" time="0">
     </testcase>
-    <testcase classname="Function &quot;hoursToMinutes&quot;" name="should return an array of movies with the correct duration for a 31 minute movie" time="0">
-      <failure>TypeError: Cannot read properties of undefined (reading &apos;0&apos;)
-    at Object.&lt;anonymous&gt; (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\tests\films.spec.js:337:36)
-    at Promise.then.completed (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-circus\build\utils.js:298:28)
-    at new Promise (&lt;anonymous&gt;)
-    at callAsyncCircusFn (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-circus\build\utils.js:231:10)
-    at _callCircusTest (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-circus\build\run.js:316:40)
-    at processTicksAndRejections (node:internal/process/task_queues:105:5)
-    at _runTest (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-circus\build\run.js:252:3)
-    at _runTestsForDescribeBlock (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-circus\build\run.js:126:9)
-    at _runTestsForDescribeBlock (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-circus\build\run.js:121:9)
-    at run (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-circus\build\run.js:71:3)
-    at runAndTransformResultsToJestFormat (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
-    at jestAdapter (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
-    at runTestInternal (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-runner\build\runTest.js:367:16)
-    at runTest (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-runner\build\runTest.js:444:34)
-    at Object.worker (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-runner\build\testWorker.js:106:12)</failure>
+    <testcase classname="Function &quot;hoursToMinutes&quot;" name="should return an array of movies with the correct duration for a 31 minute movie" time="0.001">
     </testcase>
-    <testcase classname="Function &quot;hoursToMinutes&quot;" name="should return an array of movies with the correct duration for a 341 minute movie" time="0.001">
-      <failure>TypeError: Cannot read properties of undefined (reading &apos;0&apos;)
-    at Object.&lt;anonymous&gt; (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\tests\films.spec.js:342:36)
-    at Promise.then.completed (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-circus\build\utils.js:298:28)
-    at new Promise (&lt;anonymous&gt;)
-    at callAsyncCircusFn (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-circus\build\utils.js:231:10)
-    at _callCircusTest (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-circus\build\run.js:316:40)
-    at processTicksAndRejections (node:internal/process/task_queues:105:5)
-    at _runTest (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-circus\build\run.js:252:3)
-    at _runTestsForDescribeBlock (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-circus\build\run.js:126:9)
-    at _runTestsForDescribeBlock (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-circus\build\run.js:121:9)
-    at run (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-circus\build\run.js:71:3)
-    at runAndTransformResultsToJestFormat (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
-    at jestAdapter (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
-    at runTestInternal (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-runner\build\runTest.js:367:16)
-    at runTest (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-runner\build\runTest.js:444:34)
-    at Object.worker (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-runner\build\testWorker.js:106:12)</failure>
+    <testcase classname="Function &quot;hoursToMinutes&quot;" name="should return an array of movies with the correct duration for a 341 minute movie" time="0">
     </testcase>
     <testcase classname="Function &quot;hoursToMinutes&quot;" name="should return an array of movies with the correct duration for a 2 hour movie" time="0">
-      <failure>TypeError: Cannot read properties of undefined (reading &apos;0&apos;)
-    at Object.&lt;anonymous&gt; (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\tests\films.spec.js:347:36)
-    at Promise.then.completed (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-circus\build\utils.js:298:28)
-    at new Promise (&lt;anonymous&gt;)
-    at callAsyncCircusFn (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-circus\build\utils.js:231:10)
-    at _callCircusTest (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-circus\build\run.js:316:40)
-    at processTicksAndRejections (node:internal/process/task_queues:105:5)
-    at _runTest (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-circus\build\run.js:252:3)
-    at _runTestsForDescribeBlock (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-circus\build\run.js:126:9)
-    at _runTestsForDescribeBlock (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-circus\build\run.js:121:9)
-    at run (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-circus\build\run.js:71:3)
-    at runAndTransformResultsToJestFormat (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
-    at jestAdapter (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
-    at runTestInternal (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-runner\build\runTest.js:367:16)
-    at runTest (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-runner\build\runTest.js:444:34)
-    at Object.worker (C:\Users\micro\Documents\personal\Jordi\CodigosGen\especialitzacio\sprint3\starter-code-frontend-sprint-3-movies\node_modules\jest-runner\build\testWorker.js:106:12)</failure>
     </testcase>
     <testcase classname="Function &quot;bestFilmOfYear&quot;" name="should be declared" time="0">
     </testcase>
-    <testcase classname="Function &quot;bestFilmOfYear&quot;" name="should return an array" time="0">
+    <testcase classname="Function &quot;bestFilmOfYear&quot;" name="should return an array" time="0.001">
       <failure>Error: expect(received).toBe(expected) // Object.is equality
 
 Expected: true

@@ -69,8 +69,17 @@ function moviesAverageByCategory(category) {
 }
 
 // Exercise 7: Modify the duration of movies to minutes
-function hoursToMinutes() {
-
+function hoursToMinutes(array) {
+  const result = array.map(obj => {
+    const regex = /(?:(\d+)h\s*)?(?:(\d+)min)?/;
+    const time = obj.duration.match(regex);
+    if (!time) return console.log("Qué carajo pasa!");
+    const hours = parseInt(time[1], 10) || 0;
+    const minutes = parseInt(time[2], 10) || 0;
+    const finalTime = (hours * 60) + minutes;
+    return { ...obj, duration : finalTime};
+  });
+  return result;
 }
 
 // Exercise 8: Get the best film of a year
@@ -78,7 +87,7 @@ function bestFilmOfYear() {
   
 }
 
-
+// hoursToMinutes(movies)
 
 // The following is required to make unit tests work.
 /* Environment setup. Do not modify the below code. */
