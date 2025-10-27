@@ -300,7 +300,7 @@ describe('Function "moviesAverageByCategory"', () => {
         director: 'Stanley Kubrick',
         duration: '1h 28min',
         genre: ['Drama', 'Family'],
-        score: 10
+        score: 7
       },
       {
         title: 'Film2',
@@ -308,7 +308,7 @@ describe('Function "moviesAverageByCategory"', () => {
         director: 'Stanley Kubrick',
         duration: '1h 28min',
         genre: ['Drama', 'War'],
-        score: 10
+        score: 8
       },
       {
         title: 'Film3',
@@ -316,7 +316,7 @@ describe('Function "moviesAverageByCategory"', () => {
         director: 'Stanley Kubrick',
         duration: '1h 28min',
         genre: ['Drama', 'Horror'],
-        score: 10
+        score: 9
       },
     ];  it('should be declared', () => {
     expect(typeof moviesAverageByCategory).toBe('function');
@@ -336,7 +336,7 @@ describe('Function "moviesAverageByCategory"', () => {
 
   it('should return the average by category', () => {
 
-    expect(moviesAverageByCategory(testArr, 'Drama')).toBeCloseTo(10, 2)
+    expect(moviesAverageByCategory(testArr, 'Drama')).toBeCloseTo(8, 2)
   });
 });
 
