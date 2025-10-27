@@ -376,6 +376,40 @@ describe('Function "hoursToMinutes"', () => {
 
 // Exercise 8
 describe('Function "bestFilmOfYear"', () => {
+  const testArr = [
+    {
+      title: 'Film1',
+      year: 1957,
+      director: 'Stanley Kubrick',
+      duration: '1h 28min',
+      genre: ['Drama', 'War'],
+      score: 6
+    },
+    {
+      title: 'Film2',
+      year: 1957,
+      director: 'Stanley Kubrick',
+      duration: '1h 28min',
+      genre: ['Drama', 'War'],
+      score: 8.4
+    },
+    {
+      title: 'Film3',
+      year: 1957,
+      director: 'Stanley Kubrick',
+      duration: '1h 28min',
+      genre: ['Drama', 'War'],
+      score: 5
+    },
+    {
+      title: 'Film4',
+      year: 1989,
+      director: 'Stanley Kubrick',
+      duration: '1h 34min',
+      genre: ['Drama', 'Sci-Fi'],
+      score: 9
+    },
+  ];
   it('should be declared', () => {
     expect(typeof bestFilmOfYear).toBe('function');
   });
@@ -389,32 +423,6 @@ describe('Function "bestFilmOfYear"', () => {
   });
 
   it('should return the best film of a year, searching in an array', () => {
-    const testArr = [
-      {
-        title: 'Film1',
-        year: 1957,
-        director: 'Stanley Kubrick',
-        duration: '1h 28min',
-        genre: ['Drama', 'War'],
-        score: 6
-      },
-      {
-        title: 'Film2',
-        year: 1957,
-        director: 'Stanley Kubrick',
-        duration: '1h 28min',
-        genre: ['Drama', 'War'],
-        score: 8.4
-      },
-      {
-        title: 'Film3',
-        year: 1957,
-        director: 'Stanley Kubrick',
-        duration: '1h 28min',
-        genre: ['Drama', 'War'],
-        score: 5
-      },
-    ];
     expect(bestFilmOfYear(testArr, 1957)).toEqual([
       {
         title: 'Film2',
@@ -425,6 +433,9 @@ describe('Function "bestFilmOfYear"', () => {
         score: 8.4
       }
     ]);
+  });
+  it('should return an empty array if the year does not in the input array', () => {
+    expect(bestFilmOfYear(testArr, 2000)).toEqual([]);
   });
 
 });
