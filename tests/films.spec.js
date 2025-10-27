@@ -318,7 +318,8 @@ describe('Function "moviesAverageByCategory"', () => {
         genre: ['Drama', 'Horror'],
         score: 9
       },
-    ];  it('should be declared', () => {
+    ];
+  it('should be declared', () => {
     expect(typeof moviesAverageByCategory).toBe('function');
   });
 
@@ -335,7 +336,6 @@ describe('Function "moviesAverageByCategory"', () => {
   });
 
   it('should return the average by category', () => {
-
     expect(moviesAverageByCategory(testArr, 'Drama')).toBeCloseTo(8, 2)
   });
 });
@@ -410,6 +410,7 @@ describe('Function "bestFilmOfYear"', () => {
       score: 9
     },
   ];
+  
   it('should be declared', () => {
     expect(typeof bestFilmOfYear).toBe('function');
   });
@@ -434,6 +435,7 @@ describe('Function "bestFilmOfYear"', () => {
       }
     ]);
   });
+
   it('should return an empty array if the year does not in the input array', () => {
     expect(bestFilmOfYear(testArr, 2000)).toEqual([]);
   });
