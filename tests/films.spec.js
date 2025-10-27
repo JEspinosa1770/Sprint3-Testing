@@ -293,24 +293,50 @@ describe('Function "orderByYear"', () => {
 // Exercise 6
 // YOUR CODE HERE. Test moviesAverageByCategory()
 describe('Function "moviesAverageByCategory"', () => {
-  it('should be declared', () => {
+    const testArr = [
+      {
+        title: 'Film1',
+        year: 1958,
+        director: 'Stanley Kubrick',
+        duration: '1h 28min',
+        genre: ['Drama', 'Family'],
+        score: 10
+      },
+      {
+        title: 'Film2',
+        year: 1957,
+        director: 'Stanley Kubrick',
+        duration: '1h 28min',
+        genre: ['Drama', 'War'],
+        score: 10
+      },
+      {
+        title: 'Film3',
+        year: 1963,
+        director: 'Stanley Kubrick',
+        duration: '1h 28min',
+        genre: ['Drama', 'Horror'],
+        score: 10
+      },
+    ];  it('should be declared', () => {
     expect(typeof moviesAverageByCategory).toBe('function');
   });
 
   it('should return a number if the input is a not empty string', () => {
-    expect(typeof moviesAverageByCategory('Crime')).toBe('number')
+    expect(typeof moviesAverageByCategory(testArr, 'War')).toBe('number')
   });
 
   it('should return a null if the input is a empty string', () => {
-    expect(moviesAverageByCategory('')).toBeNull();
+    expect(moviesAverageByCategory(testArr, '')).toBeNull();
   });
 
   it('should return a 0 if the category does not exist', () => {
-    expect(moviesAverageByCategory('Slasher')).toBe(0);
+    expect(moviesAverageByCategory(testArr, 'Slasher')).toBe(0);
   });
 
   it('should return the average by category', () => {
-    expect(moviesAverageByCategory('Horror')).toBeCloseTo(8.34, 2)
+
+    expect(moviesAverageByCategory(testArr, 'Drama')).toBeCloseTo(10, 2)
   });
 });
 

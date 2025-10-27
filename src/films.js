@@ -51,9 +51,9 @@ function orderByYear(array) {
 }
 
 // Exercise 6: Calculate the average of the movies in a category
-function moviesAverageByCategory(category) {
+function moviesAverageByCategory(array, category) {
   if (category == '') return null;
-  const filmsCategory = movies.filter(film => {
+  const filmsCategory = array.filter(film => {
     return film.genre.includes(category);
   });
   if (filmsCategory) {
